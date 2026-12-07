@@ -17,7 +17,6 @@
 
 Navigating dynamic environments requires balancing long-horizon route optimality with split-second reactive safety. This project implements a complete **6-module autonomous driving stack** in a 2D `60m × 40m` road environment populated with stationary roadblocks, moving vehicles, and crossing pedestrians.
 
-> **Tip:** Add a screenshot or GIF of your Matplotlib simulation window right here (e.g., `![Simulation Demo](demo.png)`) once you push the repo—visual previews dramatically increase GitHub engagement!
 
 ---
 
