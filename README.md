@@ -8,7 +8,7 @@
 [![Matplotlib](https://img.shields.io/badge/Visualization-Matplotlib-11557c?style=for-the-badge)](https://matplotlib.org/)
 [![NumPy](https://img.shields.io/badge/Math-NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)](https://numpy.org/)
 [![Architecture](https://img.shields.io/badge/Architecture-Modular%206--Layer-2ecc71?style=for-the-badge)](#-system-architecture)
-
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/yaswanth029/2D-Smart-Autonomous-Vehicle-Path-Planner/blob/main/run_demo.ipynb)
 </div>
 
 ---
